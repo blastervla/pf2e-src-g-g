@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-g-g",
+    "title": "PF2e Source: Guns & Gears",
+    "description": "PF2e content pack for source Guns & Gears.",
+    "sources": [
+      "g&g"
+    ]
+  },
+  "counts": {
+    "resource_instances": 605,
+    "source_instances": 1
+  }
+}

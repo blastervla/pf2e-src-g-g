@@ -1,0 +1,3640 @@
+{
+  "resources": [
+    {
+      "id": "feat_advanced_shooting__g&g_",
+      "name": "Advanced Shooting",
+      "path": "resources/feat_advanced_shooting_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "glue_bullet__g&g_",
+      "name": "Glue Bullet",
+      "path": "resources/item_glue_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.908200+00:00"
+    },
+    {
+      "id": "feat_impervious_vehicle__g&g_",
+      "name": "Impervious Vehicle",
+      "path": "resources/feat_impervious_vehicle_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "catapult__g&g_",
+      "name": "Catapult",
+      "path": "resources/item_catapult_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.889375+00:00"
+    },
+    {
+      "id": "backpack_catapult_stones__g&g_",
+      "name": "Backpack Catapult Stones",
+      "path": "resources/item_backpack_catapult_stones_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881596+00:00"
+    },
+    {
+      "id": "greater_blast_boots__g&g_",
+      "name": "Greater Blast Boots",
+      "path": "resources/item_greater_blast_boots_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.885283+00:00"
+    },
+    {
+      "id": "feat_basic_shooting__g&g_",
+      "name": "Basic Shooting",
+      "path": "resources/feat_basic_shooting_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ricochet_master__g&g_",
+      "name": "Ricochet Master",
+      "path": "resources/feat_ricochet_master_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "piercing_wind__g&g_",
+      "name": "Piercing Wind",
+      "path": "resources/weapon_piercing_wind_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_no_no_i_created_you__g&g_",
+      "name": "No! No! I Created You!",
+      "path": "resources/feat_no!_no!_i_created_you!_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_black_powder_blaze__g&g_",
+      "name": "Black Powder Blaze",
+      "path": "resources/feat_black_powder_blaze_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_showstopper__g&g_",
+      "name": "Showstopper",
+      "path": "resources/feat_showstopper_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tin_cobra__g&g_",
+      "name": "Tin Cobra",
+      "path": "resources/item_tin_cobra_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.941659+00:00"
+    },
+    {
+      "id": "gnome_amalgam_musket__g&g_",
+      "name": "Gnome Amalgam Musket",
+      "path": "resources/weapon_gnome_amalgam_musket_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_collapse_wall__g&g_",
+      "name": "Collapse Wall",
+      "path": "resources/feat_collapse_wall_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "light_writer__g&g_",
+      "name": "Light Writer",
+      "path": "resources/item_light_writer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.916228+00:00"
+    },
+    {
+      "id": "feat_arcane_safeguards__g&g_",
+      "name": "Arcane Safeguards",
+      "path": "resources/feat_arcane_safeguards_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fire_savvy__g&g_",
+      "name": "Fire Savvy",
+      "path": "resources/feat_fire_savvy_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "warrior_automaton__g&g_",
+      "name": "Warrior Automaton",
+      "path": "resources/heritage_warrior_automaton_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "artillerist__g&g_",
+      "name": "Artillerist",
+      "path": "resources/archetype_artillerist_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "greater_magnifying_scope__g&g_",
+      "name": "Greater Magnifying Scope",
+      "path": "resources/item_greater_magnifying_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.921055+00:00"
+    },
+    {
+      "id": "feat_fake_out__g&g_",
+      "name": "Fake Out",
+      "path": "resources/feat_fake_out_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deadeye__g&g_",
+      "name": "Deadeye",
+      "path": "resources/feat_deadeye_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_ablative_shield_plating__g&g_",
+      "name": "Lesser Ablative Shield Plating",
+      "path": "resources/item_lesser_ablative_shield_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.875022+00:00"
+    },
+    {
+      "id": "feat_called_shot__g&g_",
+      "name": "Called Shot",
+      "path": "resources/feat_called_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_ablative_shield_plating__g&g_",
+      "name": "Moderate Ablative Shield Plating",
+      "path": "resources/item_moderate_ablative_shield_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.875294+00:00"
+    },
+    {
+      "id": "alkenstar_cannon__g&g_",
+      "name": "Alkenstar Cannon",
+      "path": "resources/item_alkenstar_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.877728+00:00"
+    },
+    {
+      "id": "feat_advanced_breakthrough__g&g_",
+      "name": "Advanced Breakthrough",
+      "path": "resources/feat_advanced_breakthrough_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mage_automaton__g&g_",
+      "name": "Mage Automaton",
+      "path": "resources/heritage_mage_automaton_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "nightbreeze_machine__g&g_",
+      "name": "Nightbreeze Machine",
+      "path": "resources/item_nightbreeze_machine_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.924640+00:00"
+    },
+    {
+      "id": "spider_chair__g&g_",
+      "name": "Spider Chair",
+      "path": "resources/item_spider_chair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.935457+00:00"
+    },
+    {
+      "id": "firearm_cleaning_kit__g&g_",
+      "name": "Firearm Cleaning Kit",
+      "path": "resources/item_firearm_cleaning_kit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.904044+00:00"
+    },
+    {
+      "id": "feat_core_cannon__g&g_",
+      "name": "Core Cannon",
+      "path": "resources/feat_core_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "power_suit__g&g_",
+      "name": "Power Suit",
+      "path": "resources/armor_power_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "timepiece_grand_clock__g&g_",
+      "name": "Timepiece (Grand Clock)",
+      "path": "resources/item_timepiece_grand_clock_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.941455+00:00"
+    },
+    {
+      "id": "feat_soaring_dynamo__g&g_",
+      "name": "Soaring Dynamo",
+      "path": "resources/feat_soaring_dynamo_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vehicle_mechanic__g&g_",
+      "name": "Vehicle Mechanic",
+      "path": "resources/archetype_vehicle_mechanic_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_rebounding_assault__g&g_",
+      "name": "Rebounding Assault",
+      "path": "resources/feat_rebounding_assault_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_persistent_boost__g&g_",
+      "name": "Persistent Boost",
+      "path": "resources/feat_persistent_boost_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "magnetite_scope__g&g_",
+      "name": "Magnetite Scope",
+      "path": "resources/item_magnetite_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.920128+00:00"
+    },
+    {
+      "id": "feat_crossbow_crack_shot__g&g_",
+      "name": "Crossbow Crack Shot",
+      "path": "resources/feat_crossbow_crack_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_perfect_readiness__g&g_",
+      "name": "Perfect Readiness",
+      "path": "resources/feat_perfect_readiness_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_etheric_essence_disruptor__g&g_",
+      "name": "Greater Etheric Essence Disruptor",
+      "path": "resources/item_greater_etheric_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.900676+00:00"
+    },
+    {
+      "id": "feat_arcane_slam__g&g_",
+      "name": "Arcane Slam",
+      "path": "resources/feat_arcane_slam_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "axe_musket__g&g_",
+      "name": "Axe Musket",
+      "path": "resources/weapon_axe_musket_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "portable_weapon_mount_monopod__g&g_",
+      "name": "Portable Weapon Mount (Monopod)",
+      "path": "resources/item_portable_weapon_mount_monopod_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.928310+00:00"
+    },
+    {
+      "id": "major_clockwork_goggles__g&g_",
+      "name": "Major Clockwork Goggles",
+      "path": "resources/item_major_clockwork_goggles_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.892897+00:00"
+    },
+    {
+      "id": "feat_advanced_shooter__g&g_",
+      "name": "Advanced Shooter",
+      "path": "resources/feat_advanced_shooter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_drive_by_attack__g&g_",
+      "name": "Drive-by Attack",
+      "path": "resources/feat_drive_by_attack_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "underwater_firing_mechanism__g&g_",
+      "name": "Underwater Firing Mechanism",
+      "path": "resources/item_underwater_firing_mechanism_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.943184+00:00"
+    },
+    {
+      "id": "otherworldly_mission__g&g_",
+      "name": "Otherworldly Mission",
+      "path": "resources/background_otherworldly_mission_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_wide_overwatch__g&g_",
+      "name": "Wide Overwatch",
+      "path": "resources/feat_wide_overwatch_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_targeted_redirection__g&g_",
+      "name": "Targeted Redirection",
+      "path": "resources/feat_targeted_redirection_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "steam_winch__g&g_",
+      "name": "Steam Winch",
+      "path": "resources/item_steam_winch_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.938131+00:00"
+    },
+    {
+      "id": "lesser_blast_boots__g&g_",
+      "name": "Lesser Blast Boots",
+      "path": "resources/item_lesser_blast_boots_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.884376+00:00"
+    },
+    {
+      "id": "feat_disruptive_blur__g&g_",
+      "name": "Disruptive Blur",
+      "path": "resources/feat_disruptive_blur_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "g&g",
+      "name": "source_g&g",
+      "path": "resources/source_source_g&g.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "major_sniper_s_bead__g&g_",
+      "name": "Major Sniper's Bead",
+      "path": "resources/item_major_sniper_s_bead_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.935166+00:00"
+    },
+    {
+      "id": "feat_lesser_augmentation__g&g_",
+      "name": "Lesser Augmentation",
+      "path": "resources/feat_lesser_augmentation_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_explosive_mine__g&g_",
+      "name": "Major Explosive Mine",
+      "path": "resources/item_major_explosive_mine_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.902341+00:00"
+    },
+    {
+      "id": "feat_black_powder_embodiment__g&g_",
+      "name": "Black Powder Embodiment",
+      "path": "resources/feat_black_powder_embodiment_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ablative_armor_plating_true__g&g_",
+      "name": "Ablative Armor Plating (True)",
+      "path": "resources/item_ablative_armor_plating_true_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.874743+00:00"
+    },
+    {
+      "id": "rapier_pistol__g&g_",
+      "name": "Rapier Pistol",
+      "path": "resources/weapon_rapier_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "slide_pistol__g&g_",
+      "name": "Slide Pistol",
+      "path": "resources/weapon_slide_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_collapse_armor__g&g_",
+      "name": "Collapse Armor",
+      "path": "resources/feat_collapse_armor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bullet_dancer_burn__g&g_",
+      "name": "Bullet Dancer Burn",
+      "path": "resources/feat_bullet_dancer_burn_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_energy_beam__g&g_",
+      "name": "Energy Beam",
+      "path": "resources/feat_energy_beam_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_take_the_wheel__g&g_",
+      "name": "Take the Wheel",
+      "path": "resources/feat_take_the_wheel_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_repurposed_parts__g&g_",
+      "name": "Repurposed Parts",
+      "path": "resources/feat_repurposed_parts_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_instant_return__g&g_",
+      "name": "Instant Return",
+      "path": "resources/feat_instant_return_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "long_air_repeater__g&g_",
+      "name": "Long Air Repeater",
+      "path": "resources/weapon_long_air_repeater_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_eagle_eye__g&g_",
+      "name": "Eagle Eye",
+      "path": "resources/feat_eagle_eye_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_final_shot__g&g_",
+      "name": "Final Shot",
+      "path": "resources/feat_final_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cover_fire__g&g_",
+      "name": "Cover Fire",
+      "path": "resources/feat_cover_fire_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_explosive_entry__g&g_",
+      "name": "Explosive Entry",
+      "path": "resources/feat_explosive_entry_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "silencer__g&g_",
+      "name": "Silencer",
+      "path": "resources/item_silencer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.933520+00:00"
+    },
+    {
+      "id": "clockwork_chirper__g&g_",
+      "name": "Clockwork Chirper",
+      "path": "resources/item_clockwork_chirper_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.891346+00:00"
+    },
+    {
+      "id": "feat_dual_weapon_reload__g&g_",
+      "name": "Dual-weapon Reload",
+      "path": "resources/feat_dual_weapon_reload_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_flare_beacon__g&g_",
+      "name": "Major Flare Beacon",
+      "path": "resources/item_major_flare_beacon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.905934+00:00"
+    },
+    {
+      "id": "feat_explosive_maneuver__g&g_",
+      "name": "Explosive Maneuver",
+      "path": "resources/feat_explosive_maneuver_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ballista__g&g_",
+      "name": "Ballista",
+      "path": "resources/item_ballista_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881836+00:00"
+    },
+    {
+      "id": "tripod__g&g_",
+      "name": "Tripod",
+      "path": "resources/item_tripod_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.942544+00:00"
+    },
+    {
+      "id": "feat_gear_gnash__g&g_",
+      "name": "Gear Gnash",
+      "path": "resources/feat_gear_gnash_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_field_artillery__g&g_",
+      "name": "Field Artillery",
+      "path": "resources/feat_field_artillery_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "repeating_heavy_crossbow__g&g_",
+      "name": "Repeating Heavy Crossbow",
+      "path": "resources/weapon_repeating_heavy_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "tall_tale__g&g_",
+      "name": "Tall Tale",
+      "path": "resources/background_tall_tale_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "tech_reliant__g&g_",
+      "name": "Tech-reliant",
+      "path": "resources/background_tech_reliant_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "deputy__g&g_",
+      "name": "Deputy",
+      "path": "resources/background_deputy_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_electrify_armor__g&g_",
+      "name": "Electrify Armor",
+      "path": "resources/feat_electrify_armor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spoon_gun__g&g_",
+      "name": "Spoon Gun",
+      "path": "resources/weapon_spoon_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "awakened_adamantine_shot__g&g_",
+      "name": "Awakened Adamantine Shot",
+      "path": "resources/item_awakened_adamantine_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.880822+00:00"
+    },
+    {
+      "id": "major_exsanguinating_ammunition__g&g_",
+      "name": "Major Exsanguinating Ammunition",
+      "path": "resources/item_major_exsanguinating_ammunition_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.903077+00:00"
+    },
+    {
+      "id": "feat_eagle_eyes__g&g_",
+      "name": "Eagle Eyes",
+      "path": "resources/feat_eagle_eyes_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "scope_of_truth__g&g_",
+      "name": "Scope of Truth",
+      "path": "resources/item_scope_of_truth_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.932420+00:00"
+    },
+    {
+      "id": "lesser_explosive_mine__g&g_",
+      "name": "Lesser Explosive Mine",
+      "path": "resources/item_lesser_explosive_mine_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.901345+00:00"
+    },
+    {
+      "id": "meteor_shot__g&g_",
+      "name": "Meteor Shot",
+      "path": "resources/item_meteor_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.922663+00:00"
+    },
+    {
+      "id": "feat_practiced_reloads__g&g_",
+      "name": "Practiced Reloads",
+      "path": "resources/feat_practiced_reloads_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "double_barreled_musket__g&g_",
+      "name": "Double-barreled Musket",
+      "path": "resources/weapon_double_barreled_musket_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_dual_form_weapon__g&g_",
+      "name": "Dual-form Weapon",
+      "path": "resources/feat_dual_form_weapon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rowan_rifle__g&g_",
+      "name": "Rowan Rifle",
+      "path": "resources/item_rowan_rifle_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.931517+00:00"
+    },
+    {
+      "id": "feat_automaton_lore__g&g_",
+      "name": "Automaton Lore",
+      "path": "resources/feat_automaton_lore_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "adaptive_cogwheel__g&g_",
+      "name": "Adaptive Cogwheel",
+      "path": "resources/item_adaptive_cogwheel_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.876607+00:00"
+    },
+    {
+      "id": "feat_basic_breakthrough__g&g_",
+      "name": "Basic Breakthrough",
+      "path": "resources/feat_basic_breakthrough_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "disciple_of_the_gear__g&g_",
+      "name": "Disciple of the Gear",
+      "path": "resources/background_disciple_of_the_gear_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ignitor__g&g_",
+      "name": "Ignitor",
+      "path": "resources/item_ignitor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.911558+00:00"
+    },
+    {
+      "id": "unexpected_sharpshooter__g&g_",
+      "name": "Unexpected Sharpshooter",
+      "path": "resources/archetype_unexpected_sharpshooter_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "goldhand_arms_dealer__g&g_",
+      "name": "Goldhand Arms Dealer",
+      "path": "resources/background_goldhand_arms_dealer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "repeating_hand_crossbow__g&g_",
+      "name": "Repeating Hand Crossbow",
+      "path": "resources/weapon_repeating_hand_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "lucky_draw_bandolier__g&g_",
+      "name": "Lucky Draw Bandolier",
+      "path": "resources/item_lucky_draw_bandolier_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.916823+00:00"
+    },
+    {
+      "id": "reaper_s_grasp__g&g_",
+      "name": "Reaper's Grasp",
+      "path": "resources/item_reaper_s_grasp_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.929899+00:00"
+    },
+    {
+      "id": "feat_express_driver__g&g_",
+      "name": "Express Driver",
+      "path": "resources/feat_express_driver_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "saloon_entertainer__g&g_",
+      "name": "Saloon Entertainer",
+      "path": "resources/background_saloon_entertainer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "clockwork_goggles__g&g_",
+      "name": "Clockwork Goggles",
+      "path": "resources/item_clockwork_goggles_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.892275+00:00"
+    },
+    {
+      "id": "ghostshot_wrapping__g&g_",
+      "name": "Ghostshot Wrapping",
+      "path": "resources/item_ghostshot_wrapping_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.907940+00:00"
+    },
+    {
+      "id": "major_screech_shooter__g&g_",
+      "name": "Major Screech Shooter",
+      "path": "resources/weapon_major_screech_shooter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "alchemical_springald__g&g_",
+      "name": "Alchemical Springald",
+      "path": "resources/item_alchemical_springald_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.877385+00:00"
+    },
+    {
+      "id": "feat_unstable_redundancies__g&g_",
+      "name": "Unstable Redundancies",
+      "path": "resources/feat_unstable_redundancies_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_firearm_expert__g&g_",
+      "name": "Firearm Expert",
+      "path": "resources/feat_firearm_expert_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dwarven_scattergun__g&g_",
+      "name": "Dwarven Scattergun",
+      "path": "resources/weapon_dwarven_scattergun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_smoke_sight__g&g_",
+      "name": "Smoke Sight",
+      "path": "resources/feat_smoke_sight_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "storm_chair__g&g_",
+      "name": "Storm Chair",
+      "path": "resources/item_storm_chair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.940072+00:00"
+    },
+    {
+      "id": "feat_crafter_s_instinct__g&g_",
+      "name": "Crafter's Instinct",
+      "path": "resources/feat_crafter_s_instinct_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mortar__g&g_",
+      "name": "Mortar",
+      "path": "resources/item_mortar_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.923443+00:00"
+    },
+    {
+      "id": "feat_core_attunement__g&g_",
+      "name": "Core Attunement",
+      "path": "resources/feat_core_attunement_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_beast_gunner_dedication__g&g_",
+      "name": "Beast Gunner Dedication",
+      "path": "resources/feat_beast_gunner_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ablative_shield_plating_true__g&g_",
+      "name": "Ablative Shield Plating (True)",
+      "path": "resources/item_ablative_shield_plating_true_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.876165+00:00"
+    },
+    {
+      "id": "saved_by_clockwork__g&g_",
+      "name": "Saved by Clockwork",
+      "path": "resources/background_saved_by_clockwork_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_helpful_tinkering__g&g_",
+      "name": "Helpful Tinkering",
+      "path": "resources/feat_helpful_tinkering_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blade_launcher__g&g_",
+      "name": "Blade Launcher",
+      "path": "resources/item_blade_launcher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.884090+00:00"
+    },
+    {
+      "id": "liar_s_gun__g&g_",
+      "name": "Liar's Gun",
+      "path": "resources/item_liar_s_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.915853+00:00"
+    },
+    {
+      "id": "medicinal_clocksmith__g&g_",
+      "name": "Medicinal Clocksmith",
+      "path": "resources/background_medicinal_clocksmith_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "eroding_bullet__g&g_",
+      "name": "Eroding Bullet",
+      "path": "resources/item_eroding_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.899944+00:00"
+    },
+    {
+      "id": "day_goggles__g&g_",
+      "name": "Day Goggles",
+      "path": "resources/item_day_goggles_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.896312+00:00"
+    },
+    {
+      "id": "trustworthy_round__g&g_",
+      "name": "Trustworthy Round",
+      "path": "resources/item_trustworthy_round_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.942925+00:00"
+    },
+    {
+      "id": "feat_no_hard_feelings__g&g_",
+      "name": "No Hard Feelings",
+      "path": "resources/feat_no_hard_feelings_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_flare_beacon__g&g_",
+      "name": "Lesser Flare Beacon",
+      "path": "resources/item_lesser_flare_beacon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.904888+00:00"
+    },
+    {
+      "id": "major_magnetic_suit__g&g_",
+      "name": "Major Magnetic Suit",
+      "path": "resources/item_major_magnetic_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.919736+00:00"
+    },
+    {
+      "id": "circuit_judge__g&g_",
+      "name": "Circuit Judge",
+      "path": "resources/background_circuit_judge_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "major_magnifying_scope__g&g_",
+      "name": "Major Magnifying Scope",
+      "path": "resources/item_major_magnifying_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.921334+00:00"
+    },
+    {
+      "id": "spotter__g&g_",
+      "name": "Spotter",
+      "path": "resources/background_spotter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_controlled_bullet__g&g_",
+      "name": "Controlled Bullet",
+      "path": "resources/feat_controlled_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_construct_shell__g&g_",
+      "name": "Construct Shell",
+      "path": "resources/feat_construct_shell_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_adaptive_vision__g&g_",
+      "name": "Adaptive Vision",
+      "path": "resources/feat_adaptive_vision_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_integrated_armament__g&g_",
+      "name": "Integrated Armament",
+      "path": "resources/feat_integrated_armament_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_spider_gun__g&g_",
+      "name": "Major Spider Gun",
+      "path": "resources/weapon_major_spider_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_unerring_shot__g&g_",
+      "name": "Unerring Shot",
+      "path": "resources/feat_unerring_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "galvasphere__g&g_",
+      "name": "Galvasphere",
+      "path": "resources/item_galvasphere_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.907303+00:00"
+    },
+    {
+      "id": "incredible_handheld_spirit_singer__g&g_",
+      "name": "Incredible Handheld Spirit-singer",
+      "path": "resources/item_incredible_handheld_spirit_singer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.937644+00:00"
+    },
+    {
+      "id": "exsanguinating_ammunition__g&g_",
+      "name": "Exsanguinating Ammunition",
+      "path": "resources/item_exsanguinating_ammunition_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.902616+00:00"
+    },
+    {
+      "id": "covered_battering_ram__g&g_",
+      "name": "Covered Battering Ram",
+      "path": "resources/item_covered_battering_ram_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.882541+00:00"
+    },
+    {
+      "id": "feat_bullet_dancer_reload__g&g_",
+      "name": "Bullet Dancer Reload",
+      "path": "resources/feat_bullet_dancer_reload_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pantograph_gauntlet__g&g_",
+      "name": "Pantograph Gauntlet",
+      "path": "resources/weapon_pantograph_gauntlet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_full_automation__g&g_",
+      "name": "Full Automation",
+      "path": "resources/feat_full_automation_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_drain_vitality__g&g_",
+      "name": "Drain Vitality",
+      "path": "resources/feat_drain_vitality_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "backpack_ballista_bolts__g&g_",
+      "name": "Backpack Ballista Bolts",
+      "path": "resources/item_backpack_ballista_bolts_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881497+00:00"
+    },
+    {
+      "id": "sunken_pistol__g&g_",
+      "name": "Sunken Pistol",
+      "path": "resources/item_sunken_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.940612+00:00"
+    },
+    {
+      "id": "fiend_s_mouth_cannon__g&g_",
+      "name": "Fiend's Mouth Cannon",
+      "path": "resources/item_fiend_s_mouth_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.903724+00:00"
+    },
+    {
+      "id": "feat_master_spotter__g&g_",
+      "name": "Master Spotter",
+      "path": "resources/feat_master_spotter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_munitions_machinist__g&g_",
+      "name": "Munitions Machinist",
+      "path": "resources/feat_munitions_machinist_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "coat_pistol__g&g_",
+      "name": "Coat Pistol",
+      "path": "resources/weapon_coat_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "sniper_s_bead__g&g_",
+      "name": "Sniper's Bead",
+      "path": "resources/item_sniper_s_bead_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.934549+00:00"
+    },
+    {
+      "id": "death_coil__g&g_",
+      "name": "Death Coil",
+      "path": "resources/item_death_coil_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.896638+00:00"
+    },
+    {
+      "id": "discarded_duplicate__g&g_",
+      "name": "Discarded Duplicate",
+      "path": "resources/background_discarded_duplicate_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "drake_rifle__g&g_",
+      "name": "Drake Rifle",
+      "path": "resources/weapon_drake_rifle_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_collapse_construct__g&g_",
+      "name": "Collapse Construct",
+      "path": "resources/feat_collapse_construct_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_expert_beast_gunner_spellcasting__g&g_",
+      "name": "Expert Beast Gunner Spellcasting",
+      "path": "resources/feat_expert_beast_gunner_spellcasting_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_exsanguinating_ammunition__g&g_",
+      "name": "Greater Exsanguinating Ammunition",
+      "path": "resources/item_greater_exsanguinating_ammunition_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.902862+00:00"
+    },
+    {
+      "id": "feat_inventor_dedication__g&g_",
+      "name": "Inventor Dedication",
+      "path": "resources/feat_inventor_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_spark_fist__g&g_",
+      "name": "Spark Fist",
+      "path": "resources/feat_spark_fist_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "superb_camouflage_suit__g&g_",
+      "name": "Superb Camouflage Suit",
+      "path": "resources/item_superb_camouflage_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.888806+00:00"
+    },
+    {
+      "id": "feat_whirling_knockdown__g&g_",
+      "name": "Whirling Knockdown",
+      "path": "resources/feat_whirling_knockdown_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dagger_pistol__g&g_",
+      "name": "Dagger Pistol",
+      "path": "resources/weapon_dagger_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "pact_bound_pistol__g&g_",
+      "name": "Pact-bound Pistol",
+      "path": "resources/item_pact_bound_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.925828+00:00"
+    },
+    {
+      "id": "moderate_blast_boots__g&g_",
+      "name": "Moderate Blast Boots",
+      "path": "resources/item_moderate_blast_boots_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.884795+00:00"
+    },
+    {
+      "id": "major_chameleon_suit__g&g_",
+      "name": "Major Chameleon Suit",
+      "path": "resources/item_major_chameleon_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.890438+00:00"
+    },
+    {
+      "id": "acid_spitter__g&g_",
+      "name": "Acid Spitter",
+      "path": "resources/item_acid_spitter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.876374+00:00"
+    },
+    {
+      "id": "hyldarf_s_fang__g&g_",
+      "name": "Hyldarf's Fang",
+      "path": "resources/item_hyldarf_s_fang_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.911422+00:00"
+    },
+    {
+      "id": "feat_engine_of_destruction__g&g_",
+      "name": "Engine of Destruction",
+      "path": "resources/feat_engine_of_destruction_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_call_gun__g&g_",
+      "name": "Call Gun",
+      "path": "resources/feat_call_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_trapsmith_dedication__g&g_",
+      "name": "Trapsmith Dedication",
+      "path": "resources/feat_trapsmith_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_push_it__g&g_",
+      "name": "Push It",
+      "path": "resources/feat_push_it_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sterling_dynamo_dedication__g&g_",
+      "name": "Sterling Dynamo Dedication",
+      "path": "resources/feat_sterling_dynamo_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "undertaker__g&g_",
+      "name": "Undertaker",
+      "path": "resources/background_undertaker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_built_in_tools__g&g_",
+      "name": "Built-in Tools",
+      "path": "resources/feat_built_in_tools_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "repeating_magazine_hand_crossbow__g&g_",
+      "name": "Repeating Magazine (Hand Crossbow)",
+      "path": "resources/item_repeating_magazine_hand_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.930155+00:00"
+    },
+    {
+      "id": "greater_meteor_shot__g&g_",
+      "name": "Greater Meteor Shot",
+      "path": "resources/item_greater_meteor_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.922902+00:00"
+    },
+    {
+      "id": "feat_ricochet_legend__g&g_",
+      "name": "Ricochet Legend",
+      "path": "resources/feat_ricochet_legend_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shattering_shot__g&g_",
+      "name": "Shattering Shot",
+      "path": "resources/feat_shattering_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "alkenstar_sojourner__g&g_",
+      "name": "Alkenstar Sojourner",
+      "path": "resources/background_alkenstar_sojourner_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "gunsmith__g&g_",
+      "name": "Gunsmith",
+      "path": "resources/background_gunsmith_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_clan_pistol__g&g_",
+      "name": "Clan Pistol",
+      "path": "resources/feat_clan_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "practice_targets__g&g_",
+      "name": "Practice Targets",
+      "path": "resources/item_practice_targets_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.928779+00:00"
+    },
+    {
+      "id": "feat_i_meant_to_do_that__g&g_",
+      "name": "I Meant to Do That",
+      "path": "resources/feat_i_meant_to_do_that_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wished_alive__g&g_",
+      "name": "Wished Alive",
+      "path": "resources/background_wished_alive_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "net_launcher__g&g_",
+      "name": "Net Launcher",
+      "path": "resources/item_net_launcher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.924224+00:00"
+    },
+    {
+      "id": "feat_topple_giants__g&g_",
+      "name": "Topple Giants",
+      "path": "resources/feat_topple_giants_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_golem_dynamo__g&g_",
+      "name": "Golem Dynamo",
+      "path": "resources/feat_golem_dynamo_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "repeating_magazine_heavy_crossbow__g&g_",
+      "name": "Repeating Magazine (Heavy Crossbow)",
+      "path": "resources/item_repeating_magazine_heavy_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.930272+00:00"
+    },
+    {
+      "id": "feat_contingency_gadgets__g&g_",
+      "name": "Contingency Gadgets",
+      "path": "resources/feat_contingency_gadgets_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tentacle_cannon__g&g_",
+      "name": "Tentacle Cannon",
+      "path": "resources/weapon_tentacle_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_twin_shot_knockdown__g&g_",
+      "name": "Twin Shot Knockdown",
+      "path": "resources/feat_twin_shot_knockdown_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_explosion__g&g_",
+      "name": "Explosion",
+      "path": "resources/feat_explosion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vehicle_mechanic_dedication__g&g_",
+      "name": "Vehicle Mechanic Dedication",
+      "path": "resources/feat_vehicle_mechanic_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "air_repeater__g&g_",
+      "name": "Air Repeater",
+      "path": "resources/weapon_air_repeater_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_scatter_blast__g&g_",
+      "name": "Scatter Blast",
+      "path": "resources/feat_scatter_blast_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "holy_steam_ball__g&g_",
+      "name": "Holy Steam Ball",
+      "path": "resources/item_holy_steam_ball_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.910595+00:00"
+    },
+    {
+      "id": "feat_arcane_eye__g&g_",
+      "name": "Arcane Eye",
+      "path": "resources/feat_arcane_eye_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fulminating_shot__g&g_",
+      "name": "Fulminating Shot",
+      "path": "resources/feat_fulminating_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unexpected_sharpshooter_dedication__g&g_",
+      "name": "Unexpected Sharpshooter Dedication",
+      "path": "resources/feat_unexpected_sharpshooter_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sniping_duo__g&g_",
+      "name": "Sniping Duo",
+      "path": "resources/archetype_sniping_duo_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "bomb_launcher__g&g_",
+      "name": "Bomb Launcher",
+      "path": "resources/item_bomb_launcher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.887392+00:00"
+    },
+    {
+      "id": "sharpshooter_automaton__g&g_",
+      "name": "Sharpshooter Automaton",
+      "path": "resources/heritage_sharpshooter_automaton_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_overdrive_ally__g&g_",
+      "name": "Overdrive Ally",
+      "path": "resources/feat_overdrive_ally_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_gigavolt__g&g_",
+      "name": "Gigavolt",
+      "path": "resources/feat_gigavolt_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_breath_blaster__g&g_",
+      "name": "Major Breath Blaster",
+      "path": "resources/weapon_major_breath_blaster_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "heavy_power_suit__g&g_",
+      "name": "Heavy Power Suit",
+      "path": "resources/armor_heavy_power_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_master_siege_engineer__g&g_",
+      "name": "Master Siege Engineer",
+      "path": "resources/feat_master_siege_engineer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_slinger_s_reflexes__g&g_",
+      "name": "Slinger's Reflexes",
+      "path": "resources/feat_slinger_s_reflexes_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tamper__g&g_",
+      "name": "Tamper",
+      "path": "resources/feat_tamper_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_spyglass_modification__g&g_",
+      "name": "Spyglass Modification",
+      "path": "resources/feat_spyglass_modification_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_coughing_dragon_display__g&g_",
+      "name": "Coughing Dragon Display",
+      "path": "resources/feat_coughing_dragon_display_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wandering_preacher__g&g_",
+      "name": "Wandering Preacher",
+      "path": "resources/background_wandering_preacher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "junker__g&g_",
+      "name": "Junker",
+      "path": "resources/background_junker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "bombard__g&g_",
+      "name": "Bombard",
+      "path": "resources/item_bombard_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.887698+00:00"
+    },
+    {
+      "id": "sheriff__g&g_",
+      "name": "Sheriff",
+      "path": "resources/background_sheriff_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "trapsmith__g&g_",
+      "name": "Trapsmith",
+      "path": "resources/archetype_trapsmith_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "magnetic_suit__g&g_",
+      "name": "Magnetic Suit",
+      "path": "resources/item_magnetic_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.918342+00:00"
+    },
+    {
+      "id": "animate_dreamer__g&g_",
+      "name": "Animate Dreamer",
+      "path": "resources/item_animate_dreamer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.878552+00:00"
+    },
+    {
+      "id": "feat_diving_armor__g&g_",
+      "name": "Diving Armor",
+      "path": "resources/feat_diving_armor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_impact_foam_chassis__g&g_",
+      "name": "Major Impact Foam Chassis",
+      "path": "resources/item_major_impact_foam_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.913733+00:00"
+    },
+    {
+      "id": "feat_headshot__g&g_",
+      "name": "Headshot",
+      "path": "resources/feat_headshot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_cryomister__g&g_",
+      "name": "Moderate Cryomister",
+      "path": "resources/item_moderate_cryomister_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.894406+00:00"
+    },
+    {
+      "id": "blunderbuss__g&g_",
+      "name": "Blunderbuss",
+      "path": "resources/weapon_blunderbuss_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "mountebank_s_passage__g&g_",
+      "name": "Mountebank's Passage",
+      "path": "resources/item_mountebank_s_passage_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.923994+00:00"
+    },
+    {
+      "id": "knuckle_duster__g&g_",
+      "name": "Knuckle Duster",
+      "path": "resources/weapon_knuckle_duster_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "clockwork_diving_suit__g&g_",
+      "name": "Clockwork Diving Suit",
+      "path": "resources/item_clockwork_diving_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.891956+00:00"
+    },
+    {
+      "id": "major_material_essence_disruptor__g&g_",
+      "name": "Major Material Essence Disruptor",
+      "path": "resources/item_major_material_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.922162+00:00"
+    },
+    {
+      "id": "timepiece_desktop_clock__g&g_",
+      "name": "Timepiece (Desktop Clock)",
+      "path": "resources/item_timepiece_desktop_clock_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.941240+00:00"
+    },
+    {
+      "id": "feat_dongun_education__g&g_",
+      "name": "Dongun Education",
+      "path": "resources/feat_dongun_education_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "galvanic_mortal_coil__g&g_",
+      "name": "Galvanic Mortal Coil",
+      "path": "resources/item_galvanic_mortal_coil_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.907073+00:00"
+    },
+    {
+      "id": "feat_hot_foot__g&g_",
+      "name": "Hot Foot",
+      "path": "resources/feat_hot_foot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hunter_automaton__g&g_",
+      "name": "Hunter Automaton",
+      "path": "resources/heritage_hunter_automaton_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "spirit_snare__g&g_",
+      "name": "Spirit Snare",
+      "path": "resources/item_spirit_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.935586+00:00"
+    },
+    {
+      "id": "greater_breath_blaster__g&g_",
+      "name": "Greater Breath Blaster",
+      "path": "resources/weapon_greater_breath_blaster_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "bullet_dancer__g&g_",
+      "name": "Bullet Dancer",
+      "path": "resources/archetype_bullet_dancer_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_two_weapon_fusillade__g&g_",
+      "name": "Two-weapon Fusillade",
+      "path": "resources/feat_two_weapon_fusillade_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hired_killer__g&g_",
+      "name": "Hired Killer",
+      "path": "resources/background_hired_killer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "spike_launcher__g&g_",
+      "name": "Spike Launcher",
+      "path": "resources/weapon_spike_launcher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "energized_cartridge__g&g_",
+      "name": "Energized Cartridge",
+      "path": "resources/item_energized_cartridge_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.899750+00:00"
+    },
+    {
+      "id": "feat_hit_the_dirt__g&g_",
+      "name": "Hit the Dirt!",
+      "path": "resources/feat_hit_the_dirt!_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "darkvision_scope__g&g_",
+      "name": "Darkvision Scope",
+      "path": "resources/item_darkvision_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.895545+00:00"
+    },
+    {
+      "id": "feat_alchemical_shot__g&g_",
+      "name": "Alchemical Shot",
+      "path": "resources/feat_alchemical_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_etheric_essence_disruptor__g&g_",
+      "name": "Lesser Etheric Essence Disruptor",
+      "path": "resources/item_lesser_etheric_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.900186+00:00"
+    },
+    {
+      "id": "hammer_gun__g&g_",
+      "name": "Hammer Gun",
+      "path": "resources/weapon_hammer_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_tentacle_cannon__g&g_",
+      "name": "Greater Tentacle Cannon",
+      "path": "resources/weapon_greater_tentacle_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "large_bore_modifications__g&g_",
+      "name": "Large Bore Modifications",
+      "path": "resources/item_large_bore_modifications_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.915564+00:00"
+    },
+    {
+      "id": "round_10_pack__g&g_",
+      "name": "Round (10-pack)",
+      "path": "resources/item_round_10_pack_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.930822+00:00"
+    },
+    {
+      "id": "boastful_hunter__g&g_",
+      "name": "Boastful Hunter",
+      "path": "resources/item_boastful_hunter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.887127+00:00"
+    },
+    {
+      "id": "battering_ram__g&g_",
+      "name": "Battering Ram",
+      "path": "resources/item_battering_ram_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.882202+00:00"
+    },
+    {
+      "id": "back_alley_doctor__g&g_",
+      "name": "Back-alley Doctor",
+      "path": "resources/background_back_alley_doctor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_explosive_expert__g&g_",
+      "name": "Explosive Expert",
+      "path": "resources/feat_explosive_expert_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "firedrake__g&g_",
+      "name": "Firedrake",
+      "path": "resources/item_firedrake_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.904383+00:00"
+    },
+    {
+      "id": "feat_power_slide__g&g_",
+      "name": "Power Slide",
+      "path": "resources/feat_power_slide_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jezail__g&g_",
+      "name": "Jezail",
+      "path": "resources/weapon_jezail_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "major_etheric_essence_disruptor__g&g_",
+      "name": "Major Etheric Essence Disruptor",
+      "path": "resources/item_major_etheric_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.900973+00:00"
+    },
+    {
+      "id": "feat_negate_damage__g&g_",
+      "name": "Negate Damage",
+      "path": "resources/feat_negate_damage_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stasian_smash__g&g_",
+      "name": "Stasian Smash",
+      "path": "resources/feat_stasian_smash_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_etheric_essence_disruptor__g&g_",
+      "name": "Moderate Etheric Essence Disruptor",
+      "path": "resources/item_moderate_etheric_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.900412+00:00"
+    },
+    {
+      "id": "portable_weapon_mount_tripod_shielded__g&g_",
+      "name": "Portable Weapon Mount (Tripod, Shielded)",
+      "path": "resources/item_portable_weapon_mount_tripod,_shielded_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.928576+00:00"
+    },
+    {
+      "id": "feat_flesh_wound__g&g_",
+      "name": "Flesh Wound",
+      "path": "resources/feat_flesh_wound_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_explosive_savant__g&g_",
+      "name": "Explosive Savant",
+      "path": "resources/feat_explosive_savant_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sword_and_pistol__g&g_",
+      "name": "Sword And Pistol",
+      "path": "resources/feat_sword_and_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "subterfuge_suit__g&g_",
+      "name": "Subterfuge Suit",
+      "path": "resources/armor_subterfuge_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "instant_spy__g&g_",
+      "name": "Instant Spy",
+      "path": "resources/item_instant_spy_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.914850+00:00"
+    },
+    {
+      "id": "feat_smoke_curtain__g&g_",
+      "name": "Smoke Curtain",
+      "path": "resources/feat_smoke_curtain_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_explosive_leap__g&g_",
+      "name": "Explosive Leap",
+      "path": "resources/feat_explosive_leap_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "indomitable_keepsake__g&g_",
+      "name": "Indomitable Keepsake",
+      "path": "resources/item_indomitable_keepsake_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.913977+00:00"
+    },
+    {
+      "id": "admonishing_band__g&g_",
+      "name": "Admonishing Band",
+      "path": "resources/item_admonishing_band_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.876810+00:00"
+    },
+    {
+      "id": "feat_pistol_phenom_dedication__g&g_",
+      "name": "Pistol Phenom Dedication",
+      "path": "resources/feat_pistol_phenom_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_advanced_construct_companion__g&g_",
+      "name": "Advanced Construct Companion",
+      "path": "resources/feat_advanced_construct_companion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gunner_s_saddle__g&g_",
+      "name": "Gunner's Saddle",
+      "path": "resources/item_gunner_s_saddle_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.909295+00:00"
+    },
+    {
+      "id": "feat_ranged_disarm__g&g_",
+      "name": "Ranged Disarm",
+      "path": "resources/feat_ranged_disarm_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "electromuscular_stimulator__g&g_",
+      "name": "Electromuscular Stimulator",
+      "path": "resources/item_electromuscular_stimulator_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.899548+00:00"
+    },
+    {
+      "id": "dreaming_round__g&g_",
+      "name": "Dreaming Round",
+      "path": "resources/item_dreaming_round_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.897888+00:00"
+    },
+    {
+      "id": "awakened_silver_shot__g&g_",
+      "name": "Awakened Silver Shot",
+      "path": "resources/item_awakened_silver_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881395+00:00"
+    },
+    {
+      "id": "black_powder_knuckle_dusters__g&g_",
+      "name": "Black Powder Knuckle Dusters",
+      "path": "resources/weapon_black_powder_knuckle_dusters_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "noisemaker_snare__g&g_",
+      "name": "Noisemaker Snare",
+      "path": "resources/item_noisemaker_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.924850+00:00"
+    },
+    {
+      "id": "hwacha__g&g_",
+      "name": "Hwacha",
+      "path": "resources/item_hwacha_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.910961+00:00"
+    },
+    {
+      "id": "flame_drake_snare__g&g_",
+      "name": "Flame Drake Snare",
+      "path": "resources/item_flame_drake_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.904585+00:00"
+    },
+    {
+      "id": "double_barreled_pistol__g&g_",
+      "name": "Double-barreled Pistol",
+      "path": "resources/weapon_double_barreled_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_grit_and_tenacity__g&g_",
+      "name": "Grit And Tenacity",
+      "path": "resources/feat_grit_and_tenacity_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gunslinger__g&g_",
+      "name": "Gunslinger",
+      "path": "resources/archetype_gunslinger_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "wind_up_cart__g&g_",
+      "name": "Wind-up Cart",
+      "path": "resources/item_wind_up_cart_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.944062+00:00"
+    },
+    {
+      "id": "feat_phenom_s_verve__g&g_",
+      "name": "Phenom's Verve",
+      "path": "resources/feat_phenom_s_verve_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "driver__g&g_",
+      "name": "Driver",
+      "path": "resources/background_driver_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_demolitionist__g&g_",
+      "name": "Demolitionist",
+      "path": "resources/feat_demolitionist_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "big_boom_gun__g&g_",
+      "name": "Big Boom Gun",
+      "path": "resources/weapon_big_boom_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_chain_reaction__g&g_",
+      "name": "Chain Reaction",
+      "path": "resources/feat_chain_reaction_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_visual_fidelity__g&g_",
+      "name": "Visual Fidelity",
+      "path": "resources/feat_visual_fidelity_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unbelievable_luck__g&g_",
+      "name": "Unbelievable Luck",
+      "path": "resources/feat_unbelievable_luck_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_megavolt__g&g_",
+      "name": "Megavolt",
+      "path": "resources/feat_megavolt_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_sniper_s_bead__g&g_",
+      "name": "Greater Sniper's Bead",
+      "path": "resources/item_greater_sniper_s_bead_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.934738+00:00"
+    },
+    {
+      "id": "feat_modular_dynamo__g&g_",
+      "name": "Modular Dynamo",
+      "path": "resources/feat_modular_dynamo_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cauterize__g&g_",
+      "name": "Cauterize",
+      "path": "resources/feat_cauterize_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hair_trigger__g&g_",
+      "name": "Hair Trigger",
+      "path": "resources/feat_hair_trigger_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_gecko_pads__g&g_",
+      "name": "Greater Gecko Pads",
+      "path": "resources/item_greater_gecko_pads_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.907717+00:00"
+    },
+    {
+      "id": "greater_clockwork_goggles__g&g_",
+      "name": "Greater Clockwork Goggles",
+      "path": "resources/item_greater_clockwork_goggles_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.892577+00:00"
+    },
+    {
+      "id": "revenant__g&g_",
+      "name": "Revenant",
+      "path": "resources/background_revenant_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "sterling_dynamo__g&g_",
+      "name": "Sterling Dynamo",
+      "path": "resources/archetype_sterling_dynamo_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "puff_dragon__g&g_",
+      "name": "Puff Dragon",
+      "path": "resources/item_puff_dragon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.929365+00:00"
+    },
+    {
+      "id": "cauterizing_torch__g&g_",
+      "name": "Cauterizing Torch",
+      "path": "resources/item_cauterizing_torch_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.889555+00:00"
+    },
+    {
+      "id": "backpack_catapult__g&g_",
+      "name": "Backpack Catapult",
+      "path": "resources/weapon_backpack_catapult_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "door_ram__g&g_",
+      "name": "Door Ram",
+      "path": "resources/item_door_ram_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.897524+00:00"
+    },
+    {
+      "id": "detonating_gears_snare__g&g_",
+      "name": "Detonating Gears Snare",
+      "path": "resources/item_detonating_gears_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.897295+00:00"
+    },
+    {
+      "id": "feat_just_the_thing__g&g_",
+      "name": "Just the Thing!",
+      "path": "resources/feat_just_the_thing!_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "air_cartridge_firing_system__g&g_",
+      "name": "Air Cartridge Firing System",
+      "path": "resources/item_air_cartridge_firing_system_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.877095+00:00"
+    },
+    {
+      "id": "pistol_phenom__g&g_",
+      "name": "Pistol Phenom",
+      "path": "resources/archetype_pistol_phenom_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "reinforced_stock__g&g_",
+      "name": "Reinforced Stock",
+      "path": "resources/weapon_reinforced_stock_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_magical_resistance__g&g_",
+      "name": "Magical Resistance",
+      "path": "resources/feat_magical_resistance_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clockwork_bookshelf__g&g_",
+      "name": "Clockwork Bookshelf",
+      "path": "resources/item_clockwork_bookshelf_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.890814+00:00"
+    },
+    {
+      "id": "clockwork_researcher__g&g_",
+      "name": "Clockwork Researcher",
+      "path": "resources/background_clockwork_researcher_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "gecko_pads__g&g_",
+      "name": "Gecko Pads",
+      "path": "resources/item_gecko_pads_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.907517+00:00"
+    },
+    {
+      "id": "ballistic_cover__g&g_",
+      "name": "Ballistic Cover",
+      "path": "resources/item_ballistic_cover_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.897107+00:00"
+    },
+    {
+      "id": "growth_gun__g&g_",
+      "name": "Growth Gun",
+      "path": "resources/weapon_growth_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_axial_recall__g&g_",
+      "name": "Axial Recall",
+      "path": "resources/feat_axial_recall_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shockguard_coil__g&g_",
+      "name": "Shockguard Coil",
+      "path": "resources/item_shockguard_coil_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.932624+00:00"
+    },
+    {
+      "id": "clockwork_grappling_gun__g&g_",
+      "name": "Clockwork Grappling Gun",
+      "path": "resources/item_clockwork_grappling_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.908749+00:00"
+    },
+    {
+      "id": "greater_chameleon_suit__g&g_",
+      "name": "Greater Chameleon Suit",
+      "path": "resources/item_greater_chameleon_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.890147+00:00"
+    },
+    {
+      "id": "feat_jumping_jenny_display__g&g_",
+      "name": "Jumping Jenny Display",
+      "path": "resources/feat_jumping_jenny_display_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "binding_snare__g&g_",
+      "name": "Binding Snare",
+      "path": "resources/item_binding_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.882763+00:00"
+    },
+    {
+      "id": "mithral_tree__g&g_",
+      "name": "Mithral Tree",
+      "path": "resources/weapon_mithral_tree_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_searing_restoration__g&g_",
+      "name": "Searing Restoration",
+      "path": "resources/feat_searing_restoration_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_haphazard_repair__g&g_",
+      "name": "Haphazard Repair",
+      "path": "resources/feat_haphazard_repair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_risky_reload__g&g_",
+      "name": "Risky Reload",
+      "path": "resources/feat_risky_reload_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ubiquitous_overdrive__g&g_",
+      "name": "Ubiquitous Overdrive",
+      "path": "resources/feat_ubiquitous_overdrive_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_arcane_propulsion__g&g_",
+      "name": "Arcane Propulsion",
+      "path": "resources/feat_arcane_propulsion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_miraculous_flight__g&g_",
+      "name": "Miraculous Flight",
+      "path": "resources/feat_miraculous_flight_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_duo_s_aim__g&g_",
+      "name": "Duo's Aim",
+      "path": "resources/feat_duo_s_aim_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_defensive_armaments__g&g_",
+      "name": "Defensive Armaments",
+      "path": "resources/feat_defensive_armaments_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "three_peaked_tree__g&g_",
+      "name": "Three-Peaked Tree",
+      "path": "resources/weapon_three_peaked_tree_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_astral_blink__g&g_",
+      "name": "Astral Blink",
+      "path": "resources/feat_astral_blink_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clan_pistol__g&g_",
+      "name": "Clan Pistol",
+      "path": "resources/weapon_clan_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "flutterback_wind_up_wings__g&g_",
+      "name": "Flutterback Wind-up Wings",
+      "path": "resources/item_flutterback_wind_up_wings_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.944418+00:00"
+    },
+    {
+      "id": "feat_reverse_engineer__g&g_",
+      "name": "Reverse Engineer",
+      "path": "resources/feat_reverse_engineer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_efficient_controls__g&g_",
+      "name": "Efficient Controls",
+      "path": "resources/feat_efficient_controls_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shared_overdrive__g&g_",
+      "name": "Shared Overdrive",
+      "path": "resources/feat_shared_overdrive_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deep_freeze__g&g_",
+      "name": "Deep Freeze",
+      "path": "resources/feat_deep_freeze_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hounded_thief__g&g_",
+      "name": "Hounded Thief",
+      "path": "resources/background_hounded_thief_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "magnifying_scope__g&g_",
+      "name": "Magnifying Scope",
+      "path": "resources/item_magnifying_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.920754+00:00"
+    },
+    {
+      "id": "feat_dance_of_thunder__g&g_",
+      "name": "Dance of Thunder",
+      "path": "resources/feat_dance_of_thunder_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "flintlock_pistol__g&g_",
+      "name": "Flintlock Pistol",
+      "path": "resources/weapon_flintlock_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_firework_technician_dedication__g&g_",
+      "name": "Firework Technician Dedication",
+      "path": "resources/feat_firework_technician_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gun_sword__g&g_",
+      "name": "Gun Sword",
+      "path": "resources/weapon_gun_sword_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "awakened_cold_iron_shot__g&g_",
+      "name": "Awakened Cold Iron Shot",
+      "path": "resources/item_awakened_cold_iron_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881112+00:00"
+    },
+    {
+      "id": "fire_lance__g&g_",
+      "name": "Fire Lance",
+      "path": "resources/weapon_fire_lance_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "silencing_shot__g&g_",
+      "name": "Silencing Shot",
+      "path": "resources/item_silencing_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.933738+00:00"
+    },
+    {
+      "id": "injection_spear__g&g_",
+      "name": "Injection Spear",
+      "path": "resources/weapon_injection_spear_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "duchy_defender__g&g_",
+      "name": "Duchy Defender",
+      "path": "resources/item_duchy_defender_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.898651+00:00"
+    },
+    {
+      "id": "bayonet__g&g_",
+      "name": "Bayonet",
+      "path": "resources/weapon_bayonet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_incredible_construct_companion__g&g_",
+      "name": "Incredible Construct Companion",
+      "path": "resources/feat_incredible_construct_companion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_greater_augmentation__g&g_",
+      "name": "Greater Augmentation",
+      "path": "resources/feat_greater_augmentation_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_distracting_explosion__g&g_",
+      "name": "Distracting Explosion",
+      "path": "resources/feat_distracting_explosion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clockwork_monkey__g&g_",
+      "name": "Clockwork Monkey",
+      "path": "resources/item_clockwork_monkey_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.893402+00:00"
+    },
+    {
+      "id": "printer__g&g_",
+      "name": "Printer",
+      "path": "resources/background_printer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_spellshot_dedication__g&g_",
+      "name": "Spellshot Dedication",
+      "path": "resources/feat_spellshot_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_impact_foam_chassis__g&g_",
+      "name": "Greater Impact Foam Chassis",
+      "path": "resources/item_greater_impact_foam_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.913410+00:00"
+    },
+    {
+      "id": "petrification_cannon__g&g_",
+      "name": "Petrification Cannon",
+      "path": "resources/weapon_petrification_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "handheld_spirit_singer__g&g_",
+      "name": "Handheld Spirit-singer",
+      "path": "resources/item_handheld_spirit_singer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.936538+00:00"
+    },
+    {
+      "id": "feat_basic_modification__g&g_",
+      "name": "Basic Modification",
+      "path": "resources/feat_basic_modification_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "black_powder_dose_or_round__g&g_",
+      "name": "Black Powder (Dose Or Round)",
+      "path": "resources/item_black_powder_dose_or_round_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.883194+00:00"
+    },
+    {
+      "id": "mace_multipistol__g&g_",
+      "name": "Mace Multipistol",
+      "path": "resources/weapon_mace_multipistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "moderate_impact_foam_chassis__g&g_",
+      "name": "Moderate Impact Foam Chassis",
+      "path": "resources/item_moderate_impact_foam_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.913079+00:00"
+    },
+    {
+      "id": "greater_ablative_shield_plating__g&g_",
+      "name": "Greater Ablative Shield Plating",
+      "path": "resources/item_greater_ablative_shield_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.875572+00:00"
+    },
+    {
+      "id": "shrieking_skull__g&g_",
+      "name": "Shrieking Skull",
+      "path": "resources/item_shrieking_skull_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.933065+00:00"
+    },
+    {
+      "id": "iris_of_the_sky__g&g_",
+      "name": "Iris of the Sky",
+      "path": "resources/item_iris_of_the_sky_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.915232+00:00"
+    },
+    {
+      "id": "cane_pistol__g&g_",
+      "name": "Cane Pistol",
+      "path": "resources/weapon_cane_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "anti_tech_activist__g&g_",
+      "name": "Anti-tech Activist",
+      "path": "resources/background_anti_tech_activist_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_control_tower__g&g_",
+      "name": "Control Tower",
+      "path": "resources/feat_control_tower_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_patch_job__g&g_",
+      "name": "Patch Job",
+      "path": "resources/feat_patch_job_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_engine_bay__g&g_",
+      "name": "Engine Bay",
+      "path": "resources/feat_engine_bay_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "backpack_ballista__g&g_",
+      "name": "Backpack Ballista",
+      "path": "resources/weapon_backpack_ballista_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_shorthanded__g&g_",
+      "name": "Shorthanded",
+      "path": "resources/feat_shorthanded_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reinforced_chassis__g&g_",
+      "name": "Reinforced Chassis",
+      "path": "resources/feat_reinforced_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_recycled_cogwheels__g&g_",
+      "name": "Recycled Cogwheels",
+      "path": "resources/feat_recycled_cogwheels_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_enlarged_chassis__g&g_",
+      "name": "Enlarged Chassis",
+      "path": "resources/feat_enlarged_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_indomitable_keepsake__g&g_",
+      "name": "Major Indomitable Keepsake",
+      "path": "resources/item_major_indomitable_keepsake_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.914471+00:00"
+    },
+    {
+      "id": "feat_pistolero_s_challenge__g&g_",
+      "name": "Pistolero's Challenge",
+      "path": "resources/feat_pistolero_s_challenge_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "beast_gunner__g&g_",
+      "name": "Beast Gunner",
+      "path": "resources/archetype_beast_gunner_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_named_artillery__g&g_",
+      "name": "Named Artillery",
+      "path": "resources/feat_named_artillery_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_meteor_shot__g&g_",
+      "name": "Major Meteor Shot",
+      "path": "resources/item_major_meteor_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.923148+00:00"
+    },
+    {
+      "id": "saboteur__g&g_",
+      "name": "Saboteur",
+      "path": "resources/background_saboteur_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "greater_magnetic_suit__g&g_",
+      "name": "Greater Magnetic Suit",
+      "path": "resources/item_greater_magnetic_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.919090+00:00"
+    },
+    {
+      "id": "feat_concentrated_assault__g&g_",
+      "name": "Concentrated Assault",
+      "path": "resources/feat_concentrated_assault_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shrapnel_snare__g&g_",
+      "name": "Shrapnel Snare",
+      "path": "resources/item_shrapnel_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.932849+00:00"
+    },
+    {
+      "id": "deployable_cover__g&g_",
+      "name": "Deployable Cover",
+      "path": "resources/item_deployable_cover_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.896848+00:00"
+    },
+    {
+      "id": "feat_cannon_corner_shot__g&g_",
+      "name": "Cannon Corner Shot",
+      "path": "resources/feat_cannon_corner_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_arcane_camouflage__g&g_",
+      "name": "Arcane Camouflage",
+      "path": "resources/feat_arcane_camouflage_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_forewarn__g&g_",
+      "name": "Forewarn",
+      "path": "resources/feat_forewarn_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fire_box__g&g_",
+      "name": "Fire Box",
+      "path": "resources/item_fire_box_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.903887+00:00"
+    },
+    {
+      "id": "feat_forge_blessed_shot__g&g_",
+      "name": "Forge-blessed Shot",
+      "path": "resources/feat_forge_blessed_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_impact_foam_chassis__g&g_",
+      "name": "Lesser Impact Foam Chassis",
+      "path": "resources/item_lesser_impact_foam_chassis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.912765+00:00"
+    },
+    {
+      "id": "feat_come_at_me__g&g_",
+      "name": "Come At Me!",
+      "path": "resources/feat_come_at_me!_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "repeating_magazine_crossbow__g&g_",
+      "name": "Repeating Magazine (Crossbow)",
+      "path": "resources/item_repeating_magazine_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.930036+00:00"
+    },
+    {
+      "id": "feat_banshee_cry_display__g&g_",
+      "name": "Banshee Cry Display",
+      "path": "resources/feat_banshee_cry_display_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "violet_ray__g&g_",
+      "name": "Violet Ray",
+      "path": "resources/item_violet_ray_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.943650+00:00"
+    },
+    {
+      "id": "feat_ricochet_shot__g&g_",
+      "name": "Ricochet Shot",
+      "path": "resources/feat_ricochet_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_artillerist_dedication__g&g_",
+      "name": "Artillerist Dedication",
+      "path": "resources/feat_artillerist_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_flare_beacon__g&g_",
+      "name": "Greater Flare Beacon",
+      "path": "resources/item_greater_flare_beacon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.905581+00:00"
+    },
+    {
+      "id": "overwatch__g&g_",
+      "name": "Overwatch",
+      "path": "resources/archetype_overwatch_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "alkenstar_outlaw__g&g_",
+      "name": "Alkenstar Outlaw",
+      "path": "resources/background_alkenstar_outlaw_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_instant_backup__g&g_",
+      "name": "Instant Backup",
+      "path": "resources/feat_instant_backup_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "round_5_pack__g&g_",
+      "name": "Round (5-pack)",
+      "path": "resources/item_round_5_pack_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.930558+00:00"
+    },
+    {
+      "id": "feat_exploit_opening__g&g_",
+      "name": "Exploit Opening",
+      "path": "resources/feat_exploit_opening_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_beast_dynamo_howl__g&g_",
+      "name": "Beast Dynamo Howl",
+      "path": "resources/feat_beast_dynamo_howl_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_lucky_draw_bandolier__g&g_",
+      "name": "Greater Lucky Draw Bandolier",
+      "path": "resources/item_greater_lucky_draw_bandolier_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.917528+00:00"
+    },
+    {
+      "id": "feat_running_reload__g&g_",
+      "name": "Running Reload",
+      "path": "resources/feat_running_reload_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_safety_measures__g&g_",
+      "name": "Safety Measures",
+      "path": "resources/feat_safety_measures_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pistol_of_wonder__g&g_",
+      "name": "Pistol of Wonder",
+      "path": "resources/item_pistol_of_wonder_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.927991+00:00"
+    },
+    {
+      "id": "toymaker__g&g_",
+      "name": "Toymaker",
+      "path": "resources/background_toymaker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_piston_punch__g&g_",
+      "name": "Piston Punch",
+      "path": "resources/feat_piston_punch_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_material_essence_disruptor__g&g_",
+      "name": "Moderate Material Essence Disruptor",
+      "path": "resources/item_moderate_material_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.921758+00:00"
+    },
+    {
+      "id": "grappling_gun__g&g_",
+      "name": "Grappling Gun",
+      "path": "resources/item_grappling_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.908556+00:00"
+    },
+    {
+      "id": "traveler_s_chair__g&g_",
+      "name": "Traveler's Chair",
+      "path": "resources/item_traveler_s_chair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.941881+00:00"
+    },
+    {
+      "id": "waterproof_firearm_carrying_case__g&g_",
+      "name": "Waterproof Firearm Carrying Case",
+      "path": "resources/item_waterproof_firearm_carrying_case_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.943789+00:00"
+    },
+    {
+      "id": "major_tentacle_cannon__g&g_",
+      "name": "Major Tentacle Cannon",
+      "path": "resources/weapon_major_tentacle_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "dart_umbrella__g&g_",
+      "name": "Dart Umbrella",
+      "path": "resources/weapon_dart_umbrella_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "incredible_spirit_singer__g&g_",
+      "name": "Incredible Spirit-singer",
+      "path": "resources/item_incredible_spirit_singer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.937088+00:00"
+    },
+    {
+      "id": "feat_tag_team__g&g_",
+      "name": "Tag Team",
+      "path": "resources/feat_tag_team_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_superior_propulsion__g&g_",
+      "name": "Superior Propulsion",
+      "path": "resources/feat_superior_propulsion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vantage_shot__g&g_",
+      "name": "Vantage Shot",
+      "path": "resources/feat_vantage_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_beast_gunner_spellcasting__g&g_",
+      "name": "Basic Beast Gunner Spellcasting",
+      "path": "resources/feat_basic_beast_gunner_spellcasting_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stab_and_blast__g&g_",
+      "name": "Stab And Blast",
+      "path": "resources/feat_stab_and_blast_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "arboreal_s_revenge__g&g_",
+      "name": "Arboreal's Revenge",
+      "path": "resources/item_arboreal_s_revenge_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.880156+00:00"
+    },
+    {
+      "id": "concealed_holster__g&g_",
+      "name": "Concealed Holster",
+      "path": "resources/item_concealed_holster_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.893627+00:00"
+    },
+    {
+      "id": "gadget_skates__g&g_",
+      "name": "Gadget Skates",
+      "path": "resources/item_gadget_skates_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.906786+00:00"
+    },
+    {
+      "id": "feat_penetrating_fire__g&g_",
+      "name": "Penetrating Fire",
+      "path": "resources/feat_penetrating_fire_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hand_cannon__g&g_",
+      "name": "Hand Cannon",
+      "path": "resources/weapon_hand_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "lesser_ablative_armor_plating__g&g_",
+      "name": "Lesser Ablative Armor Plating",
+      "path": "resources/item_lesser_ablative_armor_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.873759+00:00"
+    },
+    {
+      "id": "greater_smoke_fan__g&g_",
+      "name": "Greater Smoke Fan",
+      "path": "resources/item_greater_smoke_fan_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.934348+00:00"
+    },
+    {
+      "id": "breath_blaster__g&g_",
+      "name": "Breath Blaster",
+      "path": "resources/weapon_breath_blaster_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "clockwork_box_packer__g&g_",
+      "name": "Clockwork Box Packer",
+      "path": "resources/item_clockwork_box_packer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.891085+00:00"
+    },
+    {
+      "id": "greater_ablative_armor_plating__g&g_",
+      "name": "Greater Ablative Armor Plating",
+      "path": "resources/item_greater_ablative_armor_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.874197+00:00"
+    },
+    {
+      "id": "feat_gunpowder_gauntlet__g&g_",
+      "name": "Gunpowder Gauntlet",
+      "path": "resources/feat_gunpowder_gauntlet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_phase_bullet__g&g_",
+      "name": "Phase Bullet",
+      "path": "resources/feat_phase_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spider_gun__g&g_",
+      "name": "Spider Gun",
+      "path": "resources/weapon_spider_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "inventor__g&g_",
+      "name": "Inventor",
+      "path": "resources/archetype_inventor_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "flintlock_musket__g&g_",
+      "name": "Flintlock Musket",
+      "path": "resources/weapon_flintlock_musket_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_core_rejuvenation__g&g_",
+      "name": "Core Rejuvenation",
+      "path": "resources/feat_core_rejuvenation_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_munitions_crafter__g&g_",
+      "name": "Munitions Crafter",
+      "path": "resources/feat_munitions_crafter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_slinger_s_readiness__g&g_",
+      "name": "Slinger's Readiness",
+      "path": "resources/feat_slinger_s_readiness_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "demolitionist__g&g_",
+      "name": "Demolitionist",
+      "path": "resources/archetype_demolitionist_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_triangulate__g&g_",
+      "name": "Triangulate",
+      "path": "resources/feat_triangulate_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deflecting_shot__g&g_",
+      "name": "Deflecting Shot",
+      "path": "resources/feat_deflecting_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_spider_gun__g&g_",
+      "name": "Greater Spider Gun",
+      "path": "resources/weapon_greater_spider_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "cannon__g&g_",
+      "name": "Cannon",
+      "path": "resources/item_cannon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.889110+00:00"
+    },
+    {
+      "id": "immolation_clan_pistol__g&g_",
+      "name": "Immolation Clan Pistol",
+      "path": "resources/item_immolation_clan_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.912142+00:00"
+    },
+    {
+      "id": "frog_chair__g&g_",
+      "name": "Frog Chair",
+      "path": "resources/item_frog_chair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.906218+00:00"
+    },
+    {
+      "id": "feat_manifold_modifications__g&g_",
+      "name": "Manifold Modifications",
+      "path": "resources/feat_manifold_modifications_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_material_essence_disruptor__g&g_",
+      "name": "Lesser Material Essence Disruptor",
+      "path": "resources/item_lesser_material_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.921553+00:00"
+    },
+    {
+      "id": "stepping_stone_shot__g&g_",
+      "name": "Stepping Stone Shot",
+      "path": "resources/item_stepping_stone_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.939374+00:00"
+    },
+    {
+      "id": "moderate_flare_beacon__g&g_",
+      "name": "Moderate Flare Beacon",
+      "path": "resources/item_moderate_flare_beacon_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.905221+00:00"
+    },
+    {
+      "id": "feat_scrutinizing_gaze__g&g_",
+      "name": "Scrutinizing Gaze",
+      "path": "resources/feat_scrutinizing_gaze_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unbelievable_escape__g&g_",
+      "name": "Unbelievable Escape",
+      "path": "resources/feat_unbelievable_escape_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "basic_chair__g&g_",
+      "name": "Basic Chair",
+      "path": "resources/item_basic_chair_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.881959+00:00"
+    },
+    {
+      "id": "feat_phalanx_breaker__g&g_",
+      "name": "Phalanx Breaker",
+      "path": "resources/feat_phalanx_breaker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "umbrella_injector__g&g_",
+      "name": "Umbrella Injector",
+      "path": "resources/weapon_umbrella_injector_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_fatal_bullet__g&g_",
+      "name": "Fatal Bullet",
+      "path": "resources/feat_fatal_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bullet_dancer_dedication__g&g_",
+      "name": "Bullet Dancer Dedication",
+      "path": "resources/feat_bullet_dancer_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_propeller_attachment__g&g_",
+      "name": "Propeller Attachment",
+      "path": "resources/feat_propeller_attachment_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_soaring_armor__g&g_",
+      "name": "Soaring Armor",
+      "path": "resources/feat_soaring_armor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "silver_tripod__g&g_",
+      "name": "Silver Tripod",
+      "path": "resources/item_silver_tripod_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.933947+00:00"
+    },
+    {
+      "id": "smoke_fan__g&g_",
+      "name": "Smoke Fan",
+      "path": "resources/item_smoke_fan_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.934145+00:00"
+    },
+    {
+      "id": "spellshot__g&g_",
+      "name": "Spellshot",
+      "path": "resources/archetype_spellshot_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_arcane_locomotion__g&g_",
+      "name": "Arcane Locomotion",
+      "path": "resources/feat_arcane_locomotion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gunslinger__g&g_",
+      "name": "Gunslinger",
+      "path": "resources/class_gunslinger_g&g.rpg",
+      "updated_at": "2026-04-21T01:03:25.850904"
+    },
+    {
+      "id": "inventor__g&g_",
+      "name": "Inventor",
+      "path": "resources/class_inventor_g&g.rpg",
+      "updated_at": "2026-04-21T01:03:25.850904"
+    },
+    {
+      "id": "feat_megaton_strike__g&g_",
+      "name": "Megaton Strike",
+      "path": "resources/feat_megaton_strike_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "screech_shooter__g&g_",
+      "name": "Screech Shooter",
+      "path": "resources/weapon_screech_shooter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "fairy_bullet__g&g_",
+      "name": "Fairy Bullet",
+      "path": "resources/item_fairy_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.903440+00:00"
+    },
+    {
+      "id": "feat_pistol_twirl__g&g_",
+      "name": "Pistol Twirl",
+      "path": "resources/feat_pistol_twirl_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_ablative_armor_plating__g&g_",
+      "name": "Major Ablative Armor Plating",
+      "path": "resources/item_major_ablative_armor_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.874406+00:00"
+    },
+    {
+      "id": "feat_reach_for_the_stars__g&g_",
+      "name": "Reach for the Stars",
+      "path": "resources/feat_reach_for_the_stars_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clockwork_disguise__g&g_",
+      "name": "Clockwork Disguise",
+      "path": "resources/armor_clockwork_disguise_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_that_was_a_close_one_huh__g&g_",
+      "name": "That Was a Close One, Huh?",
+      "path": "resources/feat_that_was_a_close_one,_huh?_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_demolitionist_dedication__g&g_",
+      "name": "Demolitionist Dedication",
+      "path": "resources/feat_demolitionist_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "breech_ejectors__g&g_",
+      "name": "Breech Ejectors",
+      "path": "resources/item_breech_ejectors_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.887916+00:00"
+    },
+    {
+      "id": "mechanical_symbiosis__g&g_",
+      "name": "Mechanical Symbiosis",
+      "path": "resources/background_mechanical_symbiosis_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_black_powder_boost__g&g_",
+      "name": "Black Powder Boost",
+      "path": "resources/feat_black_powder_boost_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dazzling_bullet__g&g_",
+      "name": "Dazzling Bullet",
+      "path": "resources/feat_dazzling_bullet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_arcane_communication__g&g_",
+      "name": "Arcane Communication",
+      "path": "resources/feat_arcane_communication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shooter_s_camouflage__g&g_",
+      "name": "Shooter's Camouflage",
+      "path": "resources/feat_shooter_s_camouflage_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_trick_shot__g&g_",
+      "name": "Trick Shot",
+      "path": "resources/feat_trick_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_cryomister__g&g_",
+      "name": "Greater Cryomister",
+      "path": "resources/item_greater_cryomister_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.894805+00:00"
+    },
+    {
+      "id": "lesser_cryomister__g&g_",
+      "name": "Lesser Cryomister",
+      "path": "resources/item_lesser_cryomister_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.894017+00:00"
+    },
+    {
+      "id": "repeating_crossbow__g&g_",
+      "name": "Repeating Crossbow",
+      "path": "resources/weapon_repeating_crossbow_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "camouflage_suit_base__g&g_",
+      "name": "Camouflage Suit (Base)",
+      "path": "resources/item_camouflage_suit_base_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.888314+00:00"
+    },
+    {
+      "id": "harmona_gun__g&g_",
+      "name": "Harmona Gun",
+      "path": "resources/weapon_harmona_gun_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "persistent_lodestone__g&g_",
+      "name": "Persistent Lodestone",
+      "path": "resources/item_persistent_lodestone_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.926773+00:00"
+    },
+    {
+      "id": "chameleon_suit__g&g_",
+      "name": "Chameleon Suit",
+      "path": "resources/item_chameleon_suit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.889849+00:00"
+    },
+    {
+      "id": "farmsteader__g&g_",
+      "name": "Farmsteader",
+      "path": "resources/background_farmsteader_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "dueling_pistol__g&g_",
+      "name": "Dueling Pistol",
+      "path": "resources/weapon_dueling_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "trick_driver__g&g_",
+      "name": "Trick Driver",
+      "path": "resources/archetype_trick_driver_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "junk_collector__g&g_",
+      "name": "Junk Collector",
+      "path": "resources/background_junk_collector_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "gunner_s_bandolier__g&g_",
+      "name": "Gunner's Bandolier",
+      "path": "resources/item_gunner_s_bandolier_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.909062+00:00"
+    },
+    {
+      "id": "feat_brilliant_crafter__g&g_",
+      "name": "Brilliant Crafter",
+      "path": "resources/feat_brilliant_crafter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "immaculate_holsters__g&g_",
+      "name": "Immaculate Holsters",
+      "path": "resources/item_immaculate_holsters_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.911786+00:00"
+    },
+    {
+      "id": "greater_blazons_of_shared_power__g&g_",
+      "name": "Greater Blazons Of Shared Power",
+      "path": "resources/item_greater_blazons_of_shared_power_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.886571+00:00"
+    },
+    {
+      "id": "feat_trick_driver_dedication__g&g_",
+      "name": "Trick Driver Dedication",
+      "path": "resources/feat_trick_driver_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "steelheart_21__g&g_",
+      "name": "Steelheart 21",
+      "path": "resources/item_steelheart_21_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.938974+00:00"
+    },
+    {
+      "id": "extendable_pincer__g&g_",
+      "name": "Extendable Pincer",
+      "path": "resources/item_extendable_pincer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.903228+00:00"
+    },
+    {
+      "id": "feat_gunslinger_dedication__g&g_",
+      "name": "Gunslinger Dedication",
+      "path": "resources/feat_gunslinger_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "frost_worm_snare__g&g_",
+      "name": "Frost Worm Snare",
+      "path": "resources/item_frost_worm_snare_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.906417+00:00"
+    },
+    {
+      "id": "explosive_dogslicer__g&g_",
+      "name": "Explosive Dogslicer",
+      "path": "resources/weapon_explosive_dogslicer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_explosive_mine__g&g_",
+      "name": "Greater Explosive Mine",
+      "path": "resources/item_greater_explosive_mine_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.902009+00:00"
+    },
+    {
+      "id": "clockfighter__g&g_",
+      "name": "Clockfighter",
+      "path": "resources/background_clockfighter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "firework_technician__g&g_",
+      "name": "Firework Technician",
+      "path": "resources/archetype_firework_technician_g&g.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "homing_wind_up_wings__g&g_",
+      "name": "Homing Wind-up Wings",
+      "path": "resources/item_homing_wind_up_wings_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.944764+00:00"
+    },
+    {
+      "id": "codebreaker__g&g_",
+      "name": "Codebreaker",
+      "path": "resources/background_codebreaker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_swift_intervention__g&g_",
+      "name": "Swift Intervention",
+      "path": "resources/feat_swift_intervention_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "forked_bipod__g&g_",
+      "name": "Forked Bipod",
+      "path": "resources/weapon_forked_bipod_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "press_ganged__g&g_",
+      "name": "Press-ganged",
+      "path": "resources/background_press_ganged_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "electrocable__g&g_",
+      "name": "Electrocable",
+      "path": "resources/item_electrocable_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.899225+00:00"
+    },
+    {
+      "id": "feat_devastating_weaponry__g&g_",
+      "name": "Devastating Weaponry",
+      "path": "resources/feat_devastating_weaponry_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bullet_split__g&g_",
+      "name": "Bullet Split",
+      "path": "resources/feat_bullet_split_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_magnetite_scope__g&g_",
+      "name": "Greater Magnetite Scope",
+      "path": "resources/item_greater_magnetite_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.920445+00:00"
+    },
+    {
+      "id": "feat_blast_tackle__g&g_",
+      "name": "Blast Tackle",
+      "path": "resources/feat_blast_tackle_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_automaton_armament__g&g_",
+      "name": "Automaton Armament",
+      "path": "resources/feat_automaton_armament_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_paired_shots__g&g_",
+      "name": "Paired Shots",
+      "path": "resources/feat_paired_shots_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_live_ammunition__g&g_",
+      "name": "Live Ammunition",
+      "path": "resources/feat_live_ammunition_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "heavy_ballista__g&g_",
+      "name": "Heavy Ballista",
+      "path": "resources/item_heavy_ballista_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.909722+00:00"
+    },
+    {
+      "id": "peacemaker__g&g_",
+      "name": "Peacemaker",
+      "path": "resources/item_peacemaker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.926576+00:00"
+    },
+    {
+      "id": "feat_clockwork_celerity__g&g_",
+      "name": "Clockwork Celerity",
+      "path": "resources/feat_clockwork_celerity_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dragon_mouth_pistol__g&g_",
+      "name": "Dragon Mouth Pistol",
+      "path": "resources/weapon_dragon_mouth_pistol_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_paragon_companion__g&g_",
+      "name": "Paragon Companion",
+      "path": "resources/feat_paragon_companion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "printing_press__g&g_",
+      "name": "Printing Press",
+      "path": "resources/item_printing_press_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.929042+00:00"
+    },
+    {
+      "id": "feat_lock_on__g&g_",
+      "name": "Lock On",
+      "path": "resources/feat_lock_on_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sniper_s_aim__g&g_",
+      "name": "Sniper's Aim",
+      "path": "resources/feat_sniper_s_aim_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sambuca__g&g_",
+      "name": "Sambuca",
+      "path": "resources/item_sambuca_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.931828+00:00"
+    },
+    {
+      "id": "earplugs__g&g_",
+      "name": "Earplugs",
+      "path": "resources/item_earplugs_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.898995+00:00"
+    },
+    {
+      "id": "aquarium_lamp__g&g_",
+      "name": "Aquarium Lamp",
+      "path": "resources/item_aquarium_lamp_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.879231+00:00"
+    },
+    {
+      "id": "feat_prototype_companion__g&g_",
+      "name": "Prototype Companion",
+      "path": "resources/feat_prototype_companion_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_precious_munitions__g&g_",
+      "name": "Precious Munitions",
+      "path": "resources/feat_precious_munitions_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ubiquitous_gadgets__g&g_",
+      "name": "Ubiquitous Gadgets",
+      "path": "resources/feat_ubiquitous_gadgets_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_blast_boots__g&g_",
+      "name": "Major Blast Boots",
+      "path": "resources/item_major_blast_boots_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.885645+00:00"
+    },
+    {
+      "id": "flingflenser__g&g_",
+      "name": "Flingflenser",
+      "path": "resources/weapon_flingflenser_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_screech_shooter__g&g_",
+      "name": "Greater Screech Shooter",
+      "path": "resources/weapon_greater_screech_shooter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "trebuchet__g&g_",
+      "name": "Trebuchet",
+      "path": "resources/item_trebuchet_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.942121+00:00"
+    },
+    {
+      "id": "feat_blast_lock__g&g_",
+      "name": "Blast Lock",
+      "path": "resources/feat_blast_lock_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_boost_modulation__g&g_",
+      "name": "Boost Modulation",
+      "path": "resources/feat_boost_modulation_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mechanic__g&g_",
+      "name": "Mechanic",
+      "path": "resources/background_mechanic_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_master_beast_gunner_spellcasting__g&g_",
+      "name": "Master Beast Gunner Spellcasting",
+      "path": "resources/feat_master_beast_gunner_spellcasting_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_blast_resistance__g&g_",
+      "name": "Blast Resistance",
+      "path": "resources/feat_blast_resistance_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_explosive_mine__g&g_",
+      "name": "Moderate Explosive Mine",
+      "path": "resources/item_moderate_explosive_mine_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.901682+00:00"
+    },
+    {
+      "id": "greater_stepping_stone_shot__g&g_",
+      "name": "Greater Stepping Stone Shot",
+      "path": "resources/item_greater_stepping_stone_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.939742+00:00"
+    },
+    {
+      "id": "fireworks_performer__g&g_",
+      "name": "Fireworks Performer",
+      "path": "resources/background_fireworks_performer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "steamflight_pack__g&g_",
+      "name": "Steamflight Pack",
+      "path": "resources/item_steamflight_pack_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.938549+00:00"
+    },
+    {
+      "id": "feat_blood_in_the_air__g&g_",
+      "name": "Blood in the Air",
+      "path": "resources/feat_blood_in_the_air_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reach_for_the_sky__g&g_",
+      "name": "Reach for the Sky",
+      "path": "resources/feat_reach_for_the_sky_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_cryomister__g&g_",
+      "name": "Major Cryomister",
+      "path": "resources/item_major_cryomister_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.895227+00:00"
+    },
+    {
+      "id": "feat_roadkill__g&g_",
+      "name": "Roadkill",
+      "path": "resources/feat_roadkill_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lucky_escape__g&g_",
+      "name": "Lucky Escape",
+      "path": "resources/feat_lucky_escape_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_warning_shot__g&g_",
+      "name": "Warning Shot",
+      "path": "resources/feat_warning_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_finessed_features__g&g_",
+      "name": "Finessed Features",
+      "path": "resources/feat_finessed_features_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "goblin_eye_orb__g&g_",
+      "name": "Goblin-eye Orb",
+      "path": "resources/item_goblin_eye_orb_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.908394+00:00"
+    },
+    {
+      "id": "heavy_bombard__g&g_",
+      "name": "Heavy Bombard",
+      "path": "resources/item_heavy_bombard_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.909973+00:00"
+    },
+    {
+      "id": "feat_drifter_s_juke__g&g_",
+      "name": "Drifter's Juke",
+      "path": "resources/feat_drifter_s_juke_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_controlled_blast__g&g_",
+      "name": "Controlled Blast",
+      "path": "resources/feat_controlled_blast_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_variable_core__g&g_",
+      "name": "Variable Core",
+      "path": "resources/feat_variable_core_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "waste_walker__g&g_",
+      "name": "Waste Walker",
+      "path": "resources/background_waste_walker_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_redirecting_shot__g&g_",
+      "name": "Redirecting Shot",
+      "path": "resources/feat_redirecting_shot_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pepperbox__g&g_",
+      "name": "Pepperbox",
+      "path": "resources/weapon_pepperbox_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_darkvision_scope__g&g_",
+      "name": "Greater Darkvision Scope",
+      "path": "resources/item_greater_darkvision_scope_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.895905+00:00"
+    },
+    {
+      "id": "black_powder_horn__g&g_",
+      "name": "Black Powder (Horn)",
+      "path": "resources/item_black_powder_horn_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.883505+00:00"
+    },
+    {
+      "id": "black_powder_keg__g&g_",
+      "name": "Black Powder (Keg)",
+      "path": "resources/item_black_powder_keg_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.883770+00:00"
+    },
+    {
+      "id": "feat_unshakable_grit__g&g_",
+      "name": "Unshakable Grit",
+      "path": "resources/feat_unshakable_grit_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "immovable_tripod__g&g_",
+      "name": "Immovable Tripod",
+      "path": "resources/item_immovable_tripod_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.912436+00:00"
+    },
+    {
+      "id": "feat_rain_of_bolts__g&g_",
+      "name": "Rain of Bolts",
+      "path": "resources/feat_rain_of_bolts_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spirit_singer__g&g_",
+      "name": "Spirit-singer",
+      "path": "resources/item_spirit_singer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.936071+00:00"
+    },
+    {
+      "id": "greater_indomitable_keepsake__g&g_",
+      "name": "Greater Indomitable Keepsake",
+      "path": "resources/item_greater_indomitable_keepsake_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.914230+00:00"
+    },
+    {
+      "id": "feat_goblin_jubilee_display__g&g_",
+      "name": "Goblin Jubilee Display",
+      "path": "resources/feat_goblin_jubilee_display_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_you_failed_to_account_for_this__g&g_",
+      "name": "You Failed to Account For... This!",
+      "path": "resources/feat_you_failed_to_account_for..._this!_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_material_essence_disruptor__g&g_",
+      "name": "Greater Material Essence Disruptor",
+      "path": "resources/item_greater_material_essence_disruptor_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.921954+00:00"
+    },
+    {
+      "id": "feat_converge__g&g_",
+      "name": "Converge",
+      "path": "resources/feat_converge_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "paper_shredder__g&g_",
+      "name": "Paper Shredder",
+      "path": "resources/item_paper_shredder_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.926341+00:00"
+    },
+    {
+      "id": "heated_cloak__g&g_",
+      "name": "Heated Cloak",
+      "path": "resources/item_heated_cloak_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.909483+00:00"
+    },
+    {
+      "id": "feat_overwatch_dedication__g&g_",
+      "name": "Overwatch Dedication",
+      "path": "resources/feat_overwatch_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_leap_and_fire__g&g_",
+      "name": "Leap And Fire",
+      "path": "resources/feat_leap_and_fire_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "arquebus__g&g_",
+      "name": "Arquebus",
+      "path": "resources/weapon_arquebus_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "blasting_ram__g&g_",
+      "name": "Blasting Ram",
+      "path": "resources/item_blasting_ram_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.885981+00:00"
+    },
+    {
+      "id": "feat_quick_draw__g&g_",
+      "name": "Quick Draw",
+      "path": "resources/feat_quick_draw_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "springald__g&g_",
+      "name": "Springald",
+      "path": "resources/item_springald_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.937903+00:00"
+    },
+    {
+      "id": "clockwork_megaphone__g&g_",
+      "name": "Clockwork Megaphone",
+      "path": "resources/item_clockwork_megaphone_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.893181+00:00"
+    },
+    {
+      "id": "major_ablative_shield_plating__g&g_",
+      "name": "Major Ablative Shield Plating",
+      "path": "resources/item_major_ablative_shield_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.875875+00:00"
+    },
+    {
+      "id": "automaton__g&g_",
+      "name": "Automaton",
+      "path": "resources/ancestry_automaton_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_expert_fireworks_crafter__g&g_",
+      "name": "Expert Fireworks Crafter",
+      "path": "resources/feat_expert_fireworks_crafter_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tiger_s_claw__g&g_",
+      "name": "Tiger's Claw",
+      "path": "resources/item_tiger_s_claw_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.941020+00:00"
+    },
+    {
+      "id": "feat_gigaton_strike__g&g_",
+      "name": "Gigaton Strike",
+      "path": "resources/feat_gigaton_strike_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cannoneer__g&g_",
+      "name": "Cannoneer",
+      "path": "resources/background_cannoneer_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_gadget_specialist__g&g_",
+      "name": "Gadget Specialist",
+      "path": "resources/feat_gadget_specialist_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "aromatic_ammunition__g&g_",
+      "name": "Aromatic Ammunition",
+      "path": "resources/item_aromatic_ammunition_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.880513+00:00"
+    },
+    {
+      "id": "feat_sniping_duo_dedication__g&g_",
+      "name": "Sniping Duo Dedication",
+      "path": "resources/feat_sniping_duo_dedication_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mechanical_torch__g&g_",
+      "name": "Mechanical Torch",
+      "path": "resources/item_mechanical_torch_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.922387+00:00"
+    },
+    {
+      "id": "scope_of_limning__g&g_",
+      "name": "Scope of Limning",
+      "path": "resources/item_scope_of_limning_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.932105+00:00"
+    },
+    {
+      "id": "moderate_ablative_armor_plating__g&g_",
+      "name": "Moderate Ablative Armor Plating",
+      "path": "resources/item_moderate_ablative_armor_plating_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.873986+00:00"
+    },
+    {
+      "id": "feat_piercing_critical__g&g_",
+      "name": "Piercing Critical",
+      "path": "resources/feat_piercing_critical_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blazons_of_shared_power__g&g_",
+      "name": "Blazons Of Shared Power",
+      "path": "resources/item_blazons_of_shared_power_g&g.rpg",
+      "updated_at": "2026-04-20T18:19:33.886237+00:00"
+    }
+  ]
+}
